@@ -1,0 +1,12 @@
+{
+  "name": "مِداد - منصة تعليمية",
+  "short_name": "مِداد",
+  "description": "منصة تعليمية للمدرس والطالب",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#14243b",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
